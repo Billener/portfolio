@@ -7,6 +7,8 @@ My personal portfolio site. Plain HTML and CSS, no build step.
 
 ## Publishing
 
-Hosted on Cloudflare Pages, connected to this GitHub repo. Every push to `main` redeploys the site automatically.
+Hosted on Cloudflare Workers (static assets), connected to this GitHub repo. Every push to `main` redeploys the site automatically with `npx wrangler deploy`.
 
-Build settings in Cloudflare: framework preset **None**, build command empty, output directory `/`.
+- Live site: https://portfolio.billener-yirgaw10.workers.dev
+- `wrangler.jsonc`: Cloudflare settings (serves the files in this folder)
+- `.assetsignore`: repo files that should not be served publicly
