@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Billener Yirgaw · Portfolio</title>
+  <meta name="description" content="Billener Yirgaw, Electrical Engineering student at Seattle University. Projects, experience, and contact.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top">Billener Yirgaw</a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <p class="eyebrow">Hi, I'm</p>
+      <h1>Billener Yirgaw</h1>
+      <p class="lead">Electrical Engineering student at Seattle University who likes building things that blink, beep, and solve real problems.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">See my work</a>
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+    </section>
+
+    <section id="about" class="wrap section">
+      <h2>About</h2>
+      <p>I'm an Electrical Engineering major at Seattle University (class of 2028), based in the Seattle area. I enjoy hands-on projects where hardware and code meet, like wiring sensors to a Raspberry Pi and writing the software that brings them to life.</p>
+      <p>Through programs at the University of Washington, Expedia, and Microsoft, I've done STEM research, built websites, and worked on team projects. I'm a fast learner, a dedicated athlete, and I speak English, Amharic, and Tigrigna.</p>
+      <h3>Skills</h3>
+      <ul class="tags">
+        <li>C++</li>
+        <li>Python</li>
+        <li>Java</li>
+        <li>Raspberry Pi</li>
+        <li>Circuits &amp; sensors</li>
+        <li>HTML &amp; CSS</li>
+        <li>Teamwork &amp; presenting</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="wrap section">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Raspberry Pi volume meter</h3>
+          <p>A slide potentiometer, read through an ADS1115 converter on a Raspberry Pi, sets a buzzer's volume and lights up to 5 LEDs as a live level meter.</p>
+          <p class="card-links">
+            <a href="https://github.com/Billener/raspberry-pi-volume-meter">Code →</a>
+            <a href="https://youtube.com/shorts/9tMDAt2DZ3k">Demo video →</a>
+          </p>
+        </article>
+        <article class="card">
+          <h3>Tiny house build</h3>
+          <p>With Sawhorse Revolution, worked on a student team that built a tiny house in a few weeks, donated to people experiencing homelessness.</p>
+        </article>
+        <article class="card">
+          <h3>Travel destination website</h3>
+          <p>Designed and built a website for a travel destination during the Expedia High Work Experience Program, then pitched it at the student showcase.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="wrap section">
+      <h2>Experience</h2>
+      <ul class="timeline">
+        <li><span class="when">2021 to now</span><div><strong>UW Math Science Upward Bound</strong><p>Summer sessions at the University of Washington with college lectures and independent STEM research.</p></div></li>
+        <li><span class="when">2024</span><div><strong>Microsoft Customer Experience &amp; Success Camp</strong><p>Coded small games in MakeCode with blocks and Python, and met engineers across Microsoft.</p></div></li>
+        <li><span class="when">2023</span><div><strong>Expedia High Work Experience Program</strong><p>Explored technical program management and marketing, built a website, and presented at the showcase.</p></div></li>
+        <li><span class="when">2021</span><div><strong>Minecraft Design Workshop, Mojang Studios</strong><p>Used Java and Blockbench to build characters and blocks with a team.</p></div></li>
+      </ul>
+    </section>
+
+    <section id="contact" class="wrap section">
+      <h2>Contact</h2>
+      <p>The best way to reach me is by email. I'm also on the sites below.</p>
+      <ul class="links">
+        <li><a href="mailto:billener.yirgaw10@gmail.com">billener.yirgaw10@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/billener-yirgaw/">LinkedIn</a></li>
+        <li><a href="https://github.com/Billener">GitHub</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <p>© <span id="year">2026</span> Billener Yirgaw</p>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
